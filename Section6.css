@@ -1,0 +1,154 @@
+.section6{
+    background-color: rgb(241, 241, 241);
+    height: 100vh;
+    overflow: auto;
+}
+
+
+
+.section6 .section6-title{
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+}
+.section6 .section6-title h2{
+    color: rgb(51, 51, 51);
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 38px;
+    text-align: center;
+    vertical-align: middle;
+    width: 200px;
+    padding: 40px 0;
+    border-bottom: 1px rgb(255, 48, 91) solid;
+    position: relative;
+    left: 650px;
+}
+.section6 .section6-title h2::before{
+    content: '';
+    width: 100px;
+    height: 30px;
+    border-bottom: 1px rgb(255, 48, 91) solid;
+    position: absolute;
+    top: 100px;
+    left: 50px;
+}
+.section6 .section6-title h2::after{
+    content: '';
+    width: 100px;
+    height: 5px;
+    border-bottom: 1px rgb(255, 48, 91) solid;
+    position: absolute;
+    top: 112px;
+    left: 50px;
+
+}
+
+
+.section6 .section6-content{
+    width: 100%;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center; 
+}
+.section6 .section6-content .content1{
+    background-color: white;
+    width: 24%;
+    margin: 15px;
+    margin-top: 20px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: left;
+}
+.section6 .section6-content .content1 img{
+    width: 100%;
+}
+.section6 .section6-content .content1 p{
+    color: rgb(85, 85, 85);
+    font-family: Roboto, sans-serif;
+    font-size: 16px;
+    margin-top: 20px;
+    margin: 20px;
+}
+.section6 .section6-content .content1 h4{
+    color: rgb(51, 51, 51);
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 20px;
+    margin: 5px;
+    margin-left: 20px;
+}
+.section6 .section6-content .content1 h6{
+    color: rgb(85, 85, 85);
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 13px;
+    margin: 20px;
+}
+
+
+
+.section6 .section6-content .content2{
+    background-color: white;
+    width: 24%;
+    margin: 15px;
+    margin-top: 20px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: left;
+}
+.section6 .section6-content .content2 iframe{
+    width: 100%;
+}
+.section6 .section6-content .content2 p{
+    color: rgb(85, 85, 85);
+    font-family: Roboto, sans-serif;
+    font-size: 16px;
+    margin-top: 20px;
+    margin: 20px;
+}
+.section6 .section6-content .content2 h4{
+    color: rgb(51, 51, 51);
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 20px;
+    margin: 5px;
+    margin-left: 20px;
+}
+.section6 .section6-content .content2 h6{
+    color: rgb(85, 85, 85);
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 13px;
+    margin: 20px;
+}
+
+
+
+.section6 .section6-content .content3{
+    background-color: white;
+    width: 24%;
+    margin: 15px;
+    margin-top: 20px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: left;
+}
+.section6 .section6-content .content3 img{
+    width: 100%;
+}
+.section6 .section6-content .content3 p{
+    color: rgb(85, 85, 85);
+    font-family: Roboto, sans-serif;
+    font-size: 16px;
+    margin-top: 20px;
+    margin: 20px;
+}
+.section6 .section6-content .content3 h4{
+    color: rgb(51, 51, 51);
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 20px;
+    margin: 5px;
+    margin-left: 20px;
+}
+.section6 .section6-content .content3 h6{
+    color: rgb(85, 85, 85);
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 13px;
+    margin: 20px;
+}

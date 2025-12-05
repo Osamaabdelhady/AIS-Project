@@ -1,0 +1,100 @@
+.section3{
+    background-color: white;
+    height: 125vh;
+    overflow: auto;
+
+}
+
+.section3 .section3-title{
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.section3 .section3-title h2{
+    color: rgb(51, 51, 51);
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 30px;
+    text-align: center;
+    vertical-align: middle;
+    width: 200px;
+    padding: 40px 0;
+    border-bottom: 1px rgb(255, 48, 91) solid;
+    position: relative;
+    left: 650px;
+}
+.section3 .section3-title h2::before{
+    content: '';
+    width: 100px;
+    height: 30px;
+    border-bottom: 1px rgb(255, 48, 91) solid;
+    position: absolute;
+    top: 90px;
+    left: 50px;
+}
+
+.section3 .section3-title h2::after{
+    content: '';
+    width: 100px;
+    height: 5px;
+    border-bottom: 1px rgb(255, 48, 91) solid;
+    position: absolute;
+    top: 105px;
+    left: 50px;
+
+}
+
+.section3 .section3-title a {
+    color: black;
+    margin-left: 30px;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    position: relative;
+    left: 125%;
+    transition-duration: 0.2s;
+}
+
+.section3 .section3-title  a:hover{
+    color: rgb(255, 48, 91);
+}
+
+.section3 .section3-images {
+    width: 100%;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.section3 .section3-images .span{
+    width: 24%;
+    margin: 15px;
+    display: inline-block;
+}
+
+.section3 .section3-images .span img{
+    width: 100%;
+    
+}
+
+.section3 .section3-images .span:hover{
+    background-color: black;
+}
+
+.section3 .section3-images .span img:hover{
+    opacity: 50%;
+    transition-duration: 0.15s;
+    transition-timing-function: ease-in  ;
+}
+
+
+
+
+
+
+
+
+
+
+
